@@ -1,0 +1,2313 @@
+{
+  "_comment" : "Created with OWL2VOWL (version 0.3.5), http://vowl.visualdataweb.org",
+  "header" : {
+    "languages" : [ "en", "undefined" ],
+    "baseIris" : [ "http://www.w3.org/1999/02/22-rdf-syntax-ns", "http://www.w3.org/2000/01/rdf-schema", "http://www.w3.org/2001/XMLSchema", "http://www.eudamed-ontology.org/ontology" ],
+    "title" : {
+      "en" : "EUDAMED Medical Device Catalogue Ontology"
+    },
+    "iri" : "http://www.eudamed-ontology.org/ontology",
+    "version" : "1.0.0",
+    "author" : [ "Sergio Tajuelo" ],
+    "description" : {
+      "en" : "An ontology modelling the European catalogue of high-risk medical devices and in-vitro diagnostics under the MDR (EU 2017/745) and IVDR (EU 2017/746) regulatory frameworks."
+    },
+    "other" : {
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "Sergio Tajuelo",
+        "type" : "label"
+      } ],
+      "created" : [ {
+        "identifier" : "created",
+        "language" : "undefined",
+        "value" : "2026-04-20",
+        "type" : "label"
+      } ],
+      "versionInfo" : [ {
+        "identifier" : "versionInfo",
+        "language" : "undefined",
+        "value" : "1.0.0",
+        "type" : "label"
+      } ],
+      "title" : [ {
+        "identifier" : "title",
+        "language" : "en",
+        "value" : "EUDAMED Medical Device Catalogue Ontology",
+        "type" : "label"
+      } ]
+    }
+  },
+  "namespace" : [ ],
+  "class" : [ {
+    "id" : "4",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "16",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "13",
+    "type" : "owl:Class"
+  }, {
+    "id" : "25",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "26",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "27",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "28",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "1",
+    "type" : "owl:Class"
+  }, {
+    "id" : "31",
+    "type" : "owl:Class"
+  }, {
+    "id" : "33",
+    "type" : "owl:Class"
+  }, {
+    "id" : "35",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "36",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "10",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "37",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "38",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "39",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "42",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "43",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "46",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "7",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "55",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "57",
+    "type" : "owl:Class"
+  }, {
+    "id" : "2",
+    "type" : "owl:Class"
+  }, {
+    "id" : "62",
+    "type" : "owl:Class"
+  }, {
+    "id" : "32",
+    "type" : "owl:Class"
+  }, {
+    "id" : "64",
+    "type" : "owl:Class"
+  }, {
+    "id" : "65",
+    "type" : "owl:Class"
+  }, {
+    "id" : "56",
+    "type" : "owl:Class"
+  }, {
+    "id" : "59",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "93",
+    "type" : "owl:Class"
+  }, {
+    "id" : "21",
+    "type" : "owl:Class"
+  }, {
+    "id" : "81",
+    "type" : "owl:Class"
+  }, {
+    "id" : "96",
+    "type" : "owl:Class"
+  }, {
+    "id" : "109",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "41",
+    "type" : "owl:Class"
+  }, {
+    "id" : "58",
+    "type" : "owl:Class"
+  }, {
+    "id" : "110",
+    "type" : "owl:Class"
+  }, {
+    "id" : "72",
+    "type" : "owl:Class"
+  }, {
+    "id" : "113",
+    "type" : "owl:Class"
+  }, {
+    "id" : "24",
+    "type" : "owl:Class"
+  }, {
+    "id" : "63",
+    "type" : "owl:Class"
+  }, {
+    "id" : "9",
+    "type" : "owl:Class"
+  }, {
+    "id" : "119",
+    "type" : "owl:Class"
+  }, {
+    "id" : "60",
+    "type" : "owl:Class"
+  }, {
+    "id" : "6",
+    "type" : "owl:Class"
+  }, {
+    "id" : "124",
+    "type" : "owl:Class"
+  }, {
+    "id" : "87",
+    "type" : "owl:Class"
+  }, {
+    "id" : "85",
+    "type" : "owl:Class"
+  }, {
+    "id" : "23",
+    "type" : "owl:Class"
+  }, {
+    "id" : "18",
+    "type" : "owl:Class"
+  }, {
+    "id" : "15",
+    "type" : "owl:Class"
+  }, {
+    "id" : "12",
+    "type" : "owl:Class"
+  }, {
+    "id" : "51",
+    "type" : "owl:Class"
+  }, {
+    "id" : "112",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "83",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "67",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "134",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "92",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "45",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "127",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "61",
+    "type" : "owl:Class"
+  }, {
+    "id" : "135",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "76",
+    "type" : "owl:Class"
+  }, {
+    "id" : "117",
+    "type" : "owl:Class"
+  }, {
+    "id" : "74",
+    "type" : "owl:Class"
+  }, {
+    "id" : "90",
+    "type" : "owl:Class"
+  }, {
+    "id" : "20",
+    "type" : "owl:unionOf"
+  }, {
+    "id" : "79",
+    "type" : "owl:Class"
+  }, {
+    "id" : "118",
+    "type" : "owl:Class"
+  }, {
+    "id" : "30",
+    "type" : "owl:Class"
+  }, {
+    "id" : "53",
+    "type" : "owl:Class"
+  } ],
+  "classAttribute" : [ {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "4",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "16",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#IVDRRiskClass",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "IVDRRiskClass",
+      "en" : "IVDR Risk Class"
+    },
+    "subClasses" : [ "23", "18", "15", "12" ],
+    "comment" : {
+      "en" : "Risk classification under IVDR EU 2017/746, ranging from Class A (lowest) to Class D (highest)."
+    },
+    "id" : "13",
+    "superClasses" : [ "24" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "25",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "26",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "27",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "28",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#SingleUseDevice",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SingleUseDevice",
+      "en" : "Single-Use Device"
+    },
+    "comment" : {
+      "en" : "A device intended to be used on one individual during a single procedure."
+    },
+    "id" : "1",
+    "superClasses" : [ "2" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#IVDR",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017R0746",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "IVDR",
+      "en" : "IVDR"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.eudamed-ontology.org/ontology#IVDRInstance",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "EU In Vitro Diagnostic Regulation 2017/746 as the governing regulatory framework instance."
+      },
+      "labels" : {
+        "IRI-based" : "IVDRInstance",
+        "en" : "IVDR (EU 2017/746)"
+      }
+    } ],
+    "comment" : {
+      "en" : "In Vitro Diagnostic Medical Devices Regulation EU 2017/746, establishing rules for the placing on the market of IVDs."
+    },
+    "id" : "31",
+    "superClasses" : [ "32" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#RadiationRisk",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "RadiationRisk",
+      "en" : "Radiation Risk"
+    },
+    "comment" : {
+      "en" : "Risk of unintended radiation exposure to patients or operators from an active medical device."
+    },
+    "id" : "33",
+    "superClasses" : [ "9" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "35",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "36",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "10",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "37",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "38",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "39",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "42",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "43",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "46",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "7",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#CriticalIncident",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "CriticalIncident",
+      "en" : "Critical Incident"
+    },
+    "intersection" : [ "56" ],
+    "comment" : {
+      "en" : "A serious incident that required a product recall as corrective action. Inferred by OWL equivalentClass axiom and SWRL Rule 2."
+    },
+    "attributes" : [ "intersection" ],
+    "id" : "55",
+    "superClasses" : [ "56" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#NearMissIncident",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "NearMissIncident",
+      "en" : "Near Miss Incident"
+    },
+    "comment" : {
+      "en" : "An incident that did not lead to patient harm but could have, had timely corrective action not been taken."
+    },
+    "id" : "57",
+    "superClasses" : [ "6" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#MedicalDevice",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "MedicalDevice",
+      "en" : "Medical Device"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.eudamed-ontology.org/ontology#MicraAV",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "World's smallest pacemaker; delivered transcatheterly and implanted directly in the right ventricle. Typed only as MedicalDevice to let Rule 1 and Rule 3 demonstrate SWRL inference."
+      },
+      "labels" : {
+        "IRI-based" : "MicraAV",
+        "en" : "Micra AV Leadless Pacemaker"
+      }
+    } ],
+    "subClasses" : [ "1", "58", "59", "60", "61" ],
+    "comment" : {
+      "en" : "Any instrument, apparatus, appliance, software, implant, reagent, material or other article intended by the manufacturer for use in human beings for medical purposes."
+    },
+    "id" : "2"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#InterferenceRisk",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InterferenceRisk",
+      "en" : "Interference Risk"
+    },
+    "comment" : {
+      "en" : "Risk of electromagnetic or other interference affecting device performance."
+    },
+    "id" : "62",
+    "superClasses" : [ "9" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#RegulatoryFramework",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "RegulatoryFramework",
+      "en" : "Regulatory Framework"
+    },
+    "subClasses" : [ "31", "63" ],
+    "comment" : {
+      "en" : "An EU regulation governing the placing on the market and post-market surveillance of medical devices."
+    },
+    "id" : "32"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#InSituCorrection",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InSituCorrection",
+      "en" : "In-Situ Correction"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.eudamed-ontology.org/ontology#FSCA003",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "Enhanced deployment training and updated IFU for Portico valve implantation technique. New implantation checklist mandatory for all TAVI centres."
+      },
+      "labels" : {
+        "IRI-based" : "FSCA003",
+        "en" : "FSCA-003: Portico THV deployment training update"
+      }
+    } ],
+    "comment" : {
+      "en" : "A corrective action performed on devices at their location of use without requiring their return."
+    },
+    "id" : "64",
+    "superClasses" : [ "41" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#Recall",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Recall"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.eudamed-ontology.org/ontology#FSCA002",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "Voluntary recall of affected Micra AV lots due to premature battery depletion. Replacement units provided; 97% of affected devices successfully replaced."
+      },
+      "labels" : {
+        "IRI-based" : "FSCA002",
+        "en" : "FSCA-002: Micra AV voluntary recall"
+      }
+    } ],
+    "id" : "65",
+    "superClasses" : [ "41" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#SeriousIncident",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SeriousIncident",
+      "en" : "Serious Incident"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.eudamed-ontology.org/ontology#INC003",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "Suboptimal Portico valve deployment related to technique variability; corrective action was in-situ training update FSCA-003."
+      },
+      "labels" : {
+        "IRI-based" : "INC003",
+        "en" : "INC-003: Portico THV deployment complication"
+      }
+    }, {
+      "iri" : "http://www.eudamed-ontology.org/ontology#INC001",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "Thrombotic event associated with subtherapeutic anticoagulation in HeartMate 3 LVAD recipient; corrective action was safety alert FSCA-001."
+      },
+      "labels" : {
+        "IRI-based" : "INC001",
+        "en" : "INC-001: HeartMate 3 thrombotic event"
+      }
+    }, {
+      "iri" : "http://www.eudamed-ontology.org/ontology#INC002",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "Premature battery depletion in Micra AV leadless pacemaker. Corrective action was voluntary recall FSCA-002 (Recall class instance). Rule 2 will infer INC002 as CriticalIncident."
+      },
+      "labels" : {
+        "IRI-based" : "INC002",
+        "en" : "INC-002: Micra AV premature battery depletion"
+      }
+    } ],
+    "subClasses" : [ "55" ],
+    "comment" : {
+      "en" : "An incident that directly or indirectly led, might have led or might lead to death or serious deterioration of health."
+    },
+    "id" : "56",
+    "superClasses" : [ "6" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#HighRiskDevice",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "HighRiskDevice",
+      "en" : "High Risk Device"
+    },
+    "intersection" : [ "2" ],
+    "comment" : {
+      "en" : "A medical device classified as Class III under MDR, representing the highest risk category. Inferred by OWL equivalentClass axiom (owl:hasValue :RiskClassIII) and additionally by SWRL Rule 1."
+    },
+    "attributes" : [ "intersection" ],
+    "id" : "59",
+    "superClasses" : [ "2" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#MalfunctionRisk",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "MalfunctionRisk",
+      "en" : "Malfunction Risk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.eudamed-ontology.org/ontology#RISK002",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "Risk of premature energy source depletion affecting device functionality."
+      },
+      "labels" : {
+        "IRI-based" : "RISK002",
+        "en" : "RISK-002: Premature Battery Depletion"
+      }
+    } ],
+    "comment" : {
+      "en" : "Risk arising from failure of a medical device to perform its intended function."
+    },
+    "id" : "93",
+    "superClasses" : [ "9" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#Country",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Country",
+      "en" : "Country"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.eudamed-ontology.org/ontology#France",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "French Republic, EU member."
+      },
+      "labels" : {
+        "IRI-based" : "France",
+        "en" : "France"
+      }
+    }, {
+      "iri" : "http://www.eudamed-ontology.org/ontology#Germany",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "Federal Republic of Germany, EU member."
+      },
+      "labels" : {
+        "IRI-based" : "Germany",
+        "en" : "Germany"
+      }
+    }, {
+      "iri" : "http://www.eudamed-ontology.org/ontology#Sweden",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "Kingdom of Sweden, EU member."
+      },
+      "labels" : {
+        "IRI-based" : "Sweden",
+        "en" : "Sweden"
+      }
+    }, {
+      "iri" : "http://www.eudamed-ontology.org/ontology#Netherlands",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "Kingdom of the Netherlands, EU member."
+      },
+      "labels" : {
+        "IRI-based" : "Netherlands",
+        "en" : "Netherlands"
+      }
+    }, {
+      "iri" : "http://www.eudamed-ontology.org/ontology#Ireland",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "Republic of Ireland, EU member."
+      },
+      "labels" : {
+        "IRI-based" : "Ireland",
+        "en" : "Ireland"
+      }
+    } ],
+    "comment" : {
+      "en" : "A sovereign state or territory, particularly those within the EEA enforcing EU medical device regulations."
+    },
+    "id" : "21"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#ClassIII",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ClassIII",
+      "en" : "Class III"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.eudamed-ontology.org/ontology#RiskClassIII",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "MDR Class III risk classification individual. Devices linked to this individual via hasRiskClass will be inferred as HighRiskDevice by SWRL Rule 1."
+      },
+      "labels" : {
+        "IRI-based" : "RiskClassIII",
+        "en" : "Class III Risk Classification"
+      }
+    } ],
+    "comment" : {
+      "en" : "MDR highest-risk class (e.g., cardiac implants, neurostimulators). Requires clinical evaluation and Notified Body scrutiny."
+    },
+    "id" : "81",
+    "superClasses" : [ "72" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#UserNotice",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "UserNotice",
+      "en" : "User Notice"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.eudamed-ontology.org/ontology#FSCA005",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "User notice informing cardiologists of updated screening protocol for cobalt-chromium alloy hypersensitivity prior to stent implantation."
+      },
+      "labels" : {
+        "IRI-based" : "FSCA005",
+        "en" : "FSCA-005: Cobalt-chromium alloy hypersensitivity user notice"
+      }
+    } ],
+    "comment" : {
+      "en" : "A written communication providing users with information and advice to minimise risk."
+    },
+    "id" : "96",
+    "superClasses" : [ "41" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#ImplantableActiveDevice",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ImplantableActiveDevice",
+      "en" : "Implantable Active Device"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.eudamed-ontology.org/ontology#HeartMate3",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "Left ventricular assist device (LVAD) for end-stage heart failure patients awaiting transplant."
+      },
+      "labels" : {
+        "IRI-based" : "HeartMate3",
+        "en" : "HeartMate 3 LVAD"
+      }
+    } ],
+    "intersection" : [ "2" ],
+    "comment" : {
+      "en" : "An active medical device intended to be totally or partially introduced into the human body by surgical intervention. Inferred by OWL equivalentClass axiom and SWRL Rule 3."
+    },
+    "attributes" : [ "intersection" ],
+    "id" : "109",
+    "superClasses" : [ "60" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#CorrectiveAction",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "CorrectiveAction",
+      "en" : "Corrective Action"
+    },
+    "subClasses" : [ "65", "96", "90", "64" ],
+    "comment" : {
+      "en" : "A Field Safety Corrective Action (FSCA) taken by a manufacturer to reduce a risk associated with a device already on the market."
+    },
+    "id" : "41"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#ActiveDevice",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ActiveDevice",
+      "en" : "Active Device"
+    },
+    "comment" : {
+      "en" : "A medical device that depends for its operation on a source of energy other than that generated by the human body or gravity."
+    },
+    "id" : "58",
+    "superClasses" : [ "2" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#ActiveImplant",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ActiveImplant",
+      "en" : "Active Implant"
+    },
+    "comment" : {
+      "en" : "An active device intended to be totally or partially introduced into the human body or a natural orifice, and which is intended to remain after the procedure."
+    },
+    "id" : "110",
+    "superClasses" : [ "60" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#MDRRiskClass",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "MDRRiskClass",
+      "en" : "MDR Risk Class"
+    },
+    "subClasses" : [ "81", "79", "87", "85" ],
+    "comment" : {
+      "en" : "Risk classification under MDR EU 2017/745, ranging from Class I (lowest) to Class III (highest)."
+    },
+    "id" : "72",
+    "superClasses" : [ "24" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#DiagnosticRisk",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DiagnosticRisk",
+      "en" : "Diagnostic Risk"
+    },
+    "comment" : {
+      "en" : "Risk of incorrect diagnostic result from an IVD leading to incorrect clinical decision-making."
+    },
+    "id" : "113",
+    "superClasses" : [ "9" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#RiskClass",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "RiskClass",
+      "en" : "Risk Class"
+    },
+    "subClasses" : [ "72", "13" ],
+    "comment" : {
+      "en" : "A regulatory category defining the risk level of a medical device, used to determine the applicable conformity assessment procedure."
+    },
+    "id" : "24"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#MDR",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017R0745",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "MDR",
+      "en" : "MDR"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.eudamed-ontology.org/ontology#MDRInstance",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "EU Medical Devices Regulation 2017/745 as the governing regulatory framework instance."
+      },
+      "labels" : {
+        "IRI-based" : "MDRInstance",
+        "en" : "MDR (EU 2017/745)"
+      }
+    } ],
+    "comment" : {
+      "en" : "Medical Devices Regulation EU 2017/745, establishing rules for the placing on the market of medical devices for human use."
+    },
+    "id" : "63",
+    "superClasses" : [ "32" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#Risk",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Risk",
+      "en" : "Risk"
+    },
+    "subClasses" : [ "76", "74", "33", "53", "51", "118", "113", "62", "119", "93" ],
+    "comment" : {
+      "en" : "A potential hazard associated with a medical device catalogued according to IMDRF nomenclature."
+    },
+    "id" : "9"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#InfectionRisk",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InfectionRisk",
+      "en" : "Infection Risk"
+    },
+    "comment" : {
+      "en" : "Risk of microbial contamination or infection transmission associated with device use."
+    },
+    "id" : "119",
+    "superClasses" : [ "9" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#ImplantableDevice",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ImplantableDevice",
+      "en" : "Implantable Device"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.eudamed-ontology.org/ontology#PorticoTHV",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "Self-expanding transcatheter heart valve with retrieval capability for patients with severe aortic stenosis."
+      },
+      "labels" : {
+        "IRI-based" : "PorticoTHV",
+        "en" : "Portico Transcatheter Heart Valve"
+      }
+    } ],
+    "subClasses" : [ "109", "110" ],
+    "comment" : {
+      "en" : "A medical device intended to be totally or partially introduced into the human body by surgical intervention."
+    },
+    "id" : "60",
+    "superClasses" : [ "2" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#Incident",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Incident",
+      "en" : "Incident"
+    },
+    "subClasses" : [ "56", "57" ],
+    "comment" : {
+      "en" : "A malfunction or deterioration in device characteristics which has led or could lead to patient harm."
+    },
+    "id" : "6"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#CompetentAuthority",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "CompetentAuthority",
+      "en" : "Competent Authority"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.eudamed-ontology.org/ontology#HPRA",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "Health Products Regulatory Authority - national competent authority for medical devices in Ireland."
+      },
+      "labels" : {
+        "IRI-based" : "HPRA",
+        "en" : "HPRA"
+      }
+    }, {
+      "iri" : "http://www.eudamed-ontology.org/ontology#LMVA",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "Läkemedelsverket - Swedish Medical Products Agency, national competent authority for medical devices in Sweden."
+      },
+      "labels" : {
+        "IRI-based" : "LMVA",
+        "en" : "Läkemedelsverket"
+      }
+    }, {
+      "iri" : "http://www.eudamed-ontology.org/ontology#IGJ",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "Inspectie Gezondheidszorg en Jeugd - national competent authority for medical devices in the Netherlands."
+      },
+      "labels" : {
+        "IRI-based" : "IGJ",
+        "en" : "IGJ"
+      }
+    }, {
+      "iri" : "http://www.eudamed-ontology.org/ontology#ANSM",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "Agence Nationale de Sécurité du Médicament et des Produits de Santé - national competent authority for medical devices in France."
+      },
+      "labels" : {
+        "IRI-based" : "ANSM",
+        "en" : "ANSM"
+      }
+    }, {
+      "iri" : "http://www.eudamed-ontology.org/ontology#BfArM",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "Bundesinstitut fuer Arzneimittel und Medizinprodukte - national competent authority for medical devices in Germany."
+      },
+      "labels" : {
+        "IRI-based" : "BfArM",
+        "en" : "BfArM"
+      }
+    } ],
+    "comment" : {
+      "en" : "A national authority responsible for implementing EU medical device regulations within a member state."
+    },
+    "id" : "124"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#ClassIIa",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ClassIIa",
+      "en" : "Class IIa"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.eudamed-ontology.org/ontology#RiskClassIIa",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "MDR Class IIa risk classification individual."
+      },
+      "labels" : {
+        "IRI-based" : "RiskClassIIa",
+        "en" : "Class IIa Risk Classification"
+      }
+    } ],
+    "comment" : {
+      "en" : "MDR medium-risk class (e.g., hearing aids, disposable surgical instruments). Requires Notified Body involvement."
+    },
+    "id" : "87",
+    "superClasses" : [ "72" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#ClassIIb",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ClassIIb",
+      "en" : "Class IIb"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.eudamed-ontology.org/ontology#RiskClassIIb",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "MDR Class IIb risk classification individual."
+      },
+      "labels" : {
+        "IRI-based" : "RiskClassIIb",
+        "en" : "Class IIb Risk Classification"
+      }
+    } ],
+    "comment" : {
+      "en" : "MDR medium-high risk class (e.g., ventilators, drug-eluting stents). Requires Notified Body involvement."
+    },
+    "id" : "85",
+    "superClasses" : [ "72" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#ClassA",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ClassA",
+      "en" : "Class A"
+    },
+    "comment" : {
+      "en" : "IVDR lowest-risk class (e.g., general laboratory instruments, buffers). Self-certification."
+    },
+    "id" : "23",
+    "superClasses" : [ "13" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#ClassB",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ClassB",
+      "en" : "Class B"
+    },
+    "comment" : {
+      "en" : "IVDR low-medium risk class (e.g., pregnancy tests, urinalysis tests)."
+    },
+    "id" : "18",
+    "superClasses" : [ "13" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#ClassC",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ClassC",
+      "en" : "Class C"
+    },
+    "comment" : {
+      "en" : "IVDR medium-high risk class (e.g., blood glucose monitoring, HIV diagnosis)."
+    },
+    "id" : "15",
+    "superClasses" : [ "13" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#ClassD",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ClassD",
+      "en" : "Class D"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.eudamed-ontology.org/ontology#RiskClassD",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "IVDR Class D risk classification individual."
+      },
+      "labels" : {
+        "IRI-based" : "RiskClassD",
+        "en" : "Class D Risk Classification"
+      }
+    } ],
+    "comment" : {
+      "en" : "IVDR highest-risk class (e.g., tests for blood group antigens, HIV blood donation screening)."
+    },
+    "id" : "12",
+    "superClasses" : [ "13" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#CybersecurityRisk",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "CybersecurityRisk",
+      "en" : "Cybersecurity Risk"
+    },
+    "comment" : {
+      "en" : "Risk from software vulnerabilities in connected devices that could affect device safety or performance."
+    },
+    "id" : "51",
+    "superClasses" : [ "9" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "112",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "83",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "67",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "134",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "92",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "45",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "127",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#InVitroDiagnosticDevice",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InVitroDiagnosticDevice",
+      "en" : "In Vitro Diagnostic Device"
+    },
+    "subClasses" : [ "117" ],
+    "comment" : {
+      "en" : "A medical device intended for the examination of specimens derived from the human body, such as blood, tissue, urine, etc."
+    },
+    "id" : "61",
+    "superClasses" : [ "2" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "135",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#MaterialRisk",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "MaterialRisk",
+      "en" : "Material Risk"
+    },
+    "comment" : {
+      "en" : "Risk arising from device materials, including biocompatibility and degradation concerns."
+    },
+    "id" : "76",
+    "superClasses" : [ "9" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#SelfTestDevice",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SelfTestDevice",
+      "en" : "Self-Test Device"
+    },
+    "comment" : {
+      "en" : "An IVD intended by the manufacturer to be used by lay persons, including devices used for testing services offered through information society services."
+    },
+    "id" : "117",
+    "superClasses" : [ "61" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#SoftwareRisk",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SoftwareRisk",
+      "en" : "Software Risk"
+    },
+    "comment" : {
+      "en" : "Risk arising from software defects or failures in software-based or software-dependent devices."
+    },
+    "id" : "74",
+    "superClasses" : [ "9" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#SafetyAlert",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SafetyAlert",
+      "en" : "Safety Alert"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.eudamed-ontology.org/ontology#FSCA001",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "Safety alert to all implanting centres regarding anticoagulation protocol update to reduce thrombosis risk. INR target range revised to 2.0-3.0."
+      },
+      "labels" : {
+        "IRI-based" : "FSCA001",
+        "en" : "FSCA-001: HeartMate 3 anticoagulation safety alert"
+      }
+    } ],
+    "comment" : {
+      "en" : "A field safety notice communicating a hazard without requiring physical return of devices."
+    },
+    "id" : "90",
+    "superClasses" : [ "41" ]
+  }, {
+    "instances" : 0,
+    "union" : [ "124", "30" ],
+    "attributes" : [ "anonymous", "union" ],
+    "id" : "20"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#ClassI",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ClassI",
+      "en" : "Class I"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.eudamed-ontology.org/ontology#RiskClassI",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "MDR Class I risk classification individual."
+      },
+      "labels" : {
+        "IRI-based" : "RiskClassI",
+        "en" : "Class I Risk Classification"
+      }
+    } ],
+    "comment" : {
+      "en" : "MDR lowest-risk class (e.g., bandages, examination gloves). Subject to general conformity assessment."
+    },
+    "id" : "79",
+    "superClasses" : [ "72" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#InjuryRisk",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InjuryRisk",
+      "en" : "Injury Risk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.eudamed-ontology.org/ontology#RISK001",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "Risk of thromboembolism associated with mechanical circulatory support devices."
+      },
+      "labels" : {
+        "IRI-based" : "RISK001",
+        "en" : "RISK-001: Thromboembolism"
+      }
+    }, {
+      "iri" : "http://www.eudamed-ontology.org/ontology#RISK003",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "Risk of transcatheter valve misplacement requiring re-intervention."
+      },
+      "labels" : {
+        "IRI-based" : "RISK003",
+        "en" : "RISK-003: Valve Malposition"
+      }
+    } ],
+    "comment" : {
+      "en" : "Risk of physical harm to a patient or user resulting from device use or malfunction."
+    },
+    "id" : "118",
+    "superClasses" : [ "9" ]
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#Manufacturer",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Manufacturer",
+      "en" : "Manufacturer"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.eudamed-ontology.org/ontology#BostonScientific",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "Medical device manufacturer specialising in interventional cardiology and electrophysiology, registered in Ireland."
+      },
+      "labels" : {
+        "IRI-based" : "BostonScientific",
+        "en" : "Boston Scientific Corporation"
+      }
+    }, {
+      "iri" : "http://www.eudamed-ontology.org/ontology#Philips",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "Global health technology company with healthcare division providing diagnostic imaging and monitoring systems."
+      },
+      "labels" : {
+        "IRI-based" : "Philips",
+        "en" : "Philips Healthcare"
+      }
+    }, {
+      "iri" : "http://www.eudamed-ontology.org/ontology#Medtronic",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "Global medical device company headquartered in Ireland, EU operations registered in the Netherlands."
+      },
+      "labels" : {
+        "IRI-based" : "Medtronic",
+        "en" : "Medtronic plc"
+      }
+    }, {
+      "iri" : "http://www.eudamed-ontology.org/ontology#Abbott",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "Healthcare company providing diagnostics and medical devices, registered in Germany."
+      },
+      "labels" : {
+        "IRI-based" : "Abbott",
+        "en" : "Abbott Medical Devices"
+      }
+    }, {
+      "iri" : "http://www.eudamed-ontology.org/ontology#SiemensHealthineers",
+      "baseIri" : "http://www.eudamed-ontology.org/ontology",
+      "comment" : {
+        "en" : "Medical technology company providing imaging, diagnostics and advanced therapies."
+      },
+      "labels" : {
+        "IRI-based" : "SiemensHealthineers",
+        "en" : "Siemens Healthineers AG"
+      }
+    } ],
+    "comment" : {
+      "en" : "A natural or legal person who manufactures or fully refurbishes a device and markets it under its name or trademark."
+    },
+    "id" : "30"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#ContaminationRisk",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ContaminationRisk",
+      "en" : "Contamination Risk"
+    },
+    "comment" : {
+      "en" : "Risk of chemical, biological, or particulate contamination of the device or materials."
+    },
+    "id" : "53",
+    "superClasses" : [ "9" ]
+  } ],
+  "property" : [ {
+    "id" : "0",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "3",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "5",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "8",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "11",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "14",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "17",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "19",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "22",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "29",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "34",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "40",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "44",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "47",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "48",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "49",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "50",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "52",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "54",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "66",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "68",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "69",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "70",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "71",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "73",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "75",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "77",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "78",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "80",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "82",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "84",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "86",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "88",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "89",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "91",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "94",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "95",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "97",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "98",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "99",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "100",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "101",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "102",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "103",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "104",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "105",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "106",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "107",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "108",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "111",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "114",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "115",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "116",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "120",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "121",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "122",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "123",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "125",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "126",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "128",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "129",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "130",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "131",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "132",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "133",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "136",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "137",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "138",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "139",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "140",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "141",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "142",
+    "type" : "owl:datatypeProperty"
+  } ],
+  "propertyAttribute" : [ {
+    "range" : "2",
+    "domain" : "1",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "0"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#isReusable",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "4",
+    "label" : {
+      "IRI-based" : "isReusable",
+      "en" : "is reusable"
+    },
+    "domain" : "2",
+    "comment" : {
+      "en" : "Indicates whether the device is intended to be used on more than one individual."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "3"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#hasIncidentId",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "7",
+    "label" : {
+      "IRI-based" : "hasIncidentId",
+      "en" : "has incident ID"
+    },
+    "domain" : "6",
+    "comment" : {
+      "en" : "Unique EUDAMED reference identifier for the incident."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "5"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#hasSeverity",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "10",
+    "label" : {
+      "IRI-based" : "hasSeverity",
+      "en" : "has severity"
+    },
+    "domain" : "9",
+    "comment" : {
+      "en" : "Severity level of the risk: Critical, Serious, or Moderate."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "8"
+  }, {
+    "range" : "13",
+    "domain" : "12",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "11"
+  }, {
+    "range" : "13",
+    "domain" : "15",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "14"
+  }, {
+    "range" : "13",
+    "domain" : "18",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "17"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#isLocatedIn",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "21",
+    "label" : {
+      "IRI-based" : "isLocatedIn",
+      "en" : "is located in"
+    },
+    "domain" : "20",
+    "comment" : {
+      "en" : "Relates a manufacturer or competent authority to the country of its registered office or principal place of business."
+    },
+    "attributes" : [ "object" ],
+    "id" : "19"
+  }, {
+    "range" : "13",
+    "domain" : "23",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "22"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#hasManufacturer",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "30",
+    "label" : {
+      "IRI-based" : "hasManufacturer",
+      "en" : "has manufacturer"
+    },
+    "domain" : "2",
+    "comment" : {
+      "en" : "Relates a medical device to its manufacturer as registered in EUDAMED."
+    },
+    "attributes" : [ "object", "functional" ],
+    "id" : "29"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#hasRiskName",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "35",
+    "label" : {
+      "IRI-based" : "hasRiskName",
+      "en" : "has risk name"
+    },
+    "domain" : "9",
+    "comment" : {
+      "en" : "Descriptive name of the identified risk."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "34"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#hasCorrectiveAction",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "41",
+    "label" : {
+      "IRI-based" : "hasCorrectiveAction",
+      "en" : "has corrective action"
+    },
+    "domain" : "6",
+    "comment" : {
+      "en" : "Relates an incident to the Field Safety Corrective Action initiated in response."
+    },
+    "attributes" : [ "object" ],
+    "id" : "40"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#hasDevicesAffected",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "45",
+    "label" : {
+      "IRI-based" : "hasDevicesAffected",
+      "en" : "has devices affected"
+    },
+    "minCardinality" : "1",
+    "domain" : "41",
+    "comment" : {
+      "en" : "Number of devices affected by the Field Safety Corrective Action."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "44"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#hasOutcome",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "37",
+    "label" : {
+      "IRI-based" : "hasOutcome",
+      "en" : "has outcome"
+    },
+    "domain" : "6",
+    "comment" : {
+      "en" : "Clinical or technical outcome of the incident for the patient or user."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "47"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#governedBy",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "32",
+    "label" : {
+      "IRI-based" : "governedBy",
+      "en" : "governed by"
+    },
+    "domain" : "2",
+    "comment" : {
+      "en" : "Relates a device to the EU regulatory framework under which it is placed on the market (MDR or IVDR)."
+    },
+    "attributes" : [ "object" ],
+    "id" : "48"
+  }, {
+    "range" : "9",
+    "domain" : "33",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "49"
+  }, {
+    "range" : "9",
+    "domain" : "51",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "50"
+  }, {
+    "range" : "9",
+    "domain" : "53",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "52"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#hasIntendedPurpose",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "46",
+    "label" : {
+      "IRI-based" : "hasIntendedPurpose",
+      "en" : "has intended purpose"
+    },
+    "domain" : "2",
+    "comment" : {
+      "en" : "Intended purpose specified by the manufacturer in labelling and instructions for use."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "54"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#hasContactEmail",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "67",
+    "label" : {
+      "IRI-based" : "hasContactEmail",
+      "en" : "has contact email"
+    },
+    "domain" : "30",
+    "comment" : {
+      "en" : "Official regulatory contact email address of the manufacturer."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "66"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#reportedBy",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "30",
+    "label" : {
+      "IRI-based" : "reportedBy",
+      "en" : "reported by"
+    },
+    "domain" : "6",
+    "comment" : {
+      "en" : "Relates an incident to the manufacturer that reported it to the competent authority."
+    },
+    "attributes" : [ "object" ],
+    "id" : "68"
+  }, {
+    "range" : "24",
+    "domain" : "13",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "69"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#hasStatus",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "26",
+    "label" : {
+      "IRI-based" : "hasStatus",
+      "en" : "has status"
+    },
+    "domain" : "41",
+    "comment" : {
+      "en" : "Current status of the FSCA: Open or Closed."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "70"
+  }, {
+    "range" : "24",
+    "domain" : "72",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "71"
+  }, {
+    "range" : "9",
+    "domain" : "74",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "73"
+  }, {
+    "range" : "9",
+    "domain" : "76",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "75"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#hasIMDRFCode",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "43",
+    "label" : {
+      "IRI-based" : "hasIMDRFCode",
+      "en" : "has IMDRF code"
+    },
+    "domain" : "9",
+    "comment" : {
+      "en" : "IMDRF code identifying the risk type."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "77"
+  }, {
+    "range" : "72",
+    "domain" : "79",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "78"
+  }, {
+    "range" : "72",
+    "domain" : "81",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "80"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#hasAuthorizationNumber",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "83",
+    "label" : {
+      "IRI-based" : "hasAuthorizationNumber",
+      "en" : "has authorization number"
+    },
+    "domain" : "30",
+    "comment" : {
+      "en" : "Regulatory authorization number assigned by the competent authority."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "82"
+  }, {
+    "range" : "72",
+    "domain" : "85",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "84"
+  }, {
+    "range" : "72",
+    "domain" : "87",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "86"
+  }, {
+    "range" : "41",
+    "domain" : "64",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "88"
+  }, {
+    "range" : "41",
+    "domain" : "90",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "89"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#hasDeviceName",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "92",
+    "label" : {
+      "IRI-based" : "hasDeviceName",
+      "en" : "has device name"
+    },
+    "domain" : "2",
+    "comment" : {
+      "en" : "Commercial name of the medical device as registered by the manufacturer."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "91"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#hasManufacturerName",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "38",
+    "label" : {
+      "IRI-based" : "hasManufacturerName",
+      "en" : "has manufacturer name"
+    },
+    "domain" : "30",
+    "comment" : {
+      "en" : "Official registered name of the manufacturer."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "94"
+  }, {
+    "range" : "41",
+    "domain" : "96",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "95"
+  }, {
+    "range" : "32",
+    "domain" : "63",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "97"
+  }, {
+    "range" : "32",
+    "domain" : "31",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "98"
+  }, {
+    "range" : "41",
+    "domain" : "65",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "99"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#hasUDI",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "25",
+    "label" : {
+      "IRI-based" : "hasUDI",
+      "en" : "has UDI"
+    },
+    "domain" : "2",
+    "comment" : {
+      "en" : "Unique Device Identifier (UDI-DI) assigned to the device under MDR/IVDR."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "100"
+  }, {
+    "range" : "56",
+    "domain" : "55",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "101"
+  }, {
+    "range" : "2",
+    "domain" : "59",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "102"
+  }, {
+    "range" : "2",
+    "domain" : "58",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "103"
+  }, {
+    "range" : "2",
+    "domain" : "61",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "104"
+  }, {
+    "range" : "2",
+    "domain" : "60",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "105"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#hasPatientAge",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "42",
+    "label" : {
+      "IRI-based" : "hasPatientAge",
+      "en" : "has patient age"
+    },
+    "domain" : "6",
+    "comment" : {
+      "en" : "Age of the patient involved in the incident at the time of the event."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "106"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#isAssociatedWithIncident",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "6",
+    "label" : {
+      "IRI-based" : "isAssociatedWithIncident",
+      "en" : "is associated with incident"
+    },
+    "domain" : "2",
+    "comment" : {
+      "en" : "Relates a medical device to an incident reported in EUDAMED in which the device was involved."
+    },
+    "attributes" : [ "object" ],
+    "id" : "107"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#isSubclassifiedUnder",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "24",
+    "label" : {
+      "IRI-based" : "isSubclassifiedUnder",
+      "en" : "is subclassified under"
+    },
+    "domain" : "24",
+    "comment" : {
+      "en" : "Relates a risk class to a higher-level category. Declared as TransitiveProperty to enable chained hierarchy inference."
+    },
+    "attributes" : [ "object", "transitive" ],
+    "id" : "108"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#hasActionDate",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "112",
+    "label" : {
+      "IRI-based" : "hasActionDate",
+      "en" : "has action date"
+    },
+    "domain" : "41",
+    "comment" : {
+      "en" : "Date on which the FSCA was initiated by the manufacturer."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "111"
+  }, {
+    "range" : "6",
+    "domain" : "57",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "114"
+  }, {
+    "range" : "6",
+    "domain" : "56",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "115"
+  }, {
+    "range" : "61",
+    "domain" : "117",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "116"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#isImplantable",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "16",
+    "label" : {
+      "IRI-based" : "isImplantable",
+      "en" : "is implantable"
+    },
+    "domain" : "2",
+    "comment" : {
+      "en" : "Indicates whether the device is intended to be introduced into the human body."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "120"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#associatedWithRisk",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "9",
+    "label" : {
+      "IRI-based" : "associatedWithRisk",
+      "en" : "associated with risk"
+    },
+    "domain" : "6",
+    "comment" : {
+      "en" : "Relates an incident to the underlying IMDRF-coded risk category that contributed to the event."
+    },
+    "attributes" : [ "object" ],
+    "id" : "121"
+  }, {
+    "range" : "60",
+    "domain" : "109",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "122"
+  }, {
+    "range" : "9",
+    "domain" : "93",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "123"
+  }, {
+    "range" : "60",
+    "domain" : "110",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "125"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#hasEUDAMEDSRN",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "127",
+    "label" : {
+      "IRI-based" : "hasEUDAMEDSRN",
+      "en" : "has EUDAMED SRN"
+    },
+    "domain" : "30",
+    "comment" : {
+      "en" : "Single Registration Number (SRN) assigned to the manufacturer in EUDAMED."
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "126"
+  }, {
+    "range" : "9",
+    "domain" : "113",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "128"
+  }, {
+    "range" : "9",
+    "domain" : "118",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "129"
+  }, {
+    "range" : "9",
+    "domain" : "119",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "130"
+  }, {
+    "range" : "9",
+    "domain" : "62",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "131"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#hasRiskClass",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "24",
+    "label" : {
+      "IRI-based" : "hasRiskClass",
+      "en" : "has risk class"
+    },
+    "domain" : "2",
+    "comment" : {
+      "en" : "Relates a medical device to its assigned risk classification under MDR or IVDR."
+    },
+    "attributes" : [ "object" ],
+    "id" : "132"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#isActive",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "28",
+    "label" : {
+      "IRI-based" : "isActive",
+      "en" : "is active"
+    },
+    "domain" : "2",
+    "comment" : {
+      "en" : "Indicates whether the device depends on an energy source other than the human body."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "133"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#associatedWithRisk",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "9",
+    "label" : {
+      "IRI-based" : "associatedWithRisk",
+      "en" : "associated with risk"
+    },
+    "domain" : "56",
+    "comment" : {
+      "en" : "Relates an incident to the underlying IMDRF-coded risk category that contributed to the event."
+    },
+    "attributes" : [ "object", "someValues" ],
+    "id" : "136"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#hasReportDate",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "36",
+    "label" : {
+      "IRI-based" : "hasReportDate",
+      "en" : "has report date"
+    },
+    "domain" : "6",
+    "comment" : {
+      "en" : "Date on which the incident was formally reported to the competent authority."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "137"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#supervisedBy",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "124",
+    "label" : {
+      "IRI-based" : "supervisedBy",
+      "en" : "supervised by"
+    },
+    "domain" : "30",
+    "comment" : {
+      "en" : "Relates a manufacturer to the national competent authority responsible for market surveillance."
+    },
+    "attributes" : [ "object" ],
+    "id" : "138"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#hasDeviceId",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "134",
+    "label" : {
+      "IRI-based" : "hasDeviceId",
+      "en" : "has device ID"
+    },
+    "domain" : "2",
+    "comment" : {
+      "en" : "Unique identifier of the medical device in EUDAMED (e.g., DEV-001)."
+    },
+    "attributes" : [ "datatype", "functional" ],
+    "id" : "139"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#hasFSCAId",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "135",
+    "label" : {
+      "IRI-based" : "hasFSCAId",
+      "en" : "has FSCA ID"
+    },
+    "domain" : "41",
+    "comment" : {
+      "en" : "Unique EUDAMED reference identifier for the Field Safety Corrective Action."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "140"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#hasProbability",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "39",
+    "label" : {
+      "IRI-based" : "hasProbability",
+      "en" : "has probability"
+    },
+    "domain" : "9",
+    "comment" : {
+      "en" : "Estimated probability of occurrence of the risk: High, Medium, or Low."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "141"
+  }, {
+    "iri" : "http://www.eudamed-ontology.org/ontology#isIVD",
+    "baseIri" : "http://www.eudamed-ontology.org/ontology",
+    "range" : "27",
+    "label" : {
+      "IRI-based" : "isIVD",
+      "en" : "is IVD"
+    },
+    "domain" : "2",
+    "comment" : {
+      "en" : "Indicates whether the device is an in vitro diagnostic device governed by IVDR."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "142"
+  } ]
+}
